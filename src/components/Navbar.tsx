@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { MenuIcon, XIcon, SunIcon, MoonIcon, ZapIcon } from 'lucide-react';
+import { MenuIcon, XIcon, SunIcon, MoonIcon } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
+import TapsysLogo from '../tapsys-logo.png';
 
 const navLinks = [
   { label: 'Products', href: '#products' },
@@ -20,13 +21,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Brand */}
         <Link to="/" className="flex items-center gap-2.5 group">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-500 flex items-center justify-center shadow-glow group-hover:scale-110 transition-transform">
-            <ZapIcon size={16} className="text-white" />
-          </div>
-          <div className="flex flex-col leading-none">
-            <span className="text-sm font-bold dark:text-white text-gray-900 tracking-tight">Tapsys</span>
-            <span className="text-[10px] dark:text-emerald-400 text-emerald-600 font-semibold tracking-wider uppercase">Payment Gateway</span>
-          </div>
+          <img src={TapsysLogo} alt="Tapsys Logo" className="h-8 w-auto group-hover:scale-110 transition-transform" />
         </Link>
 
         {/* Desktop nav */}

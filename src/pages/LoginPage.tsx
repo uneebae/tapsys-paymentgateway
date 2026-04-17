@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { EyeIcon, EyeOffIcon, ZapIcon, ArrowRightIcon } from 'lucide-react';
+import { EyeIcon, EyeOffIcon, ArrowRightIcon } from 'lucide-react';
+import TapsysLogo from '../tapsys-logo.png';
 
 export function LoginPage() {
   const navigate = useNavigate();
@@ -19,14 +20,8 @@ export function LoginPage() {
       {/* Left panel */}
       <div className="hidden lg:flex flex-col justify-between w-[45%] bg-gradient-to-br from-sky-400 via-blue-500 to-cyan-500 p-10 relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_70%,rgba(255,255,255,0.12),transparent)] pointer-events-none" />
-        <Link to="/" className="flex items-center gap-2.5 relative z-10">
-          <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
-            <ZapIcon size={18} className="text-white" />
-          </div>
-          <div className="flex flex-col leading-none">
-            <span className="text-sm font-bold text-white tracking-tight">Tapsys</span>
-            <span className="text-[9px] text-white/70 font-semibold tracking-widest uppercase">Payment Gateway</span>
-          </div>
+        <Link to="/" className="inline-block relative z-10">
+          <img src={TapsysLogo} alt="Tapsys Logo" className="h-9 w-auto filter brightness-0 invert" />
         </Link>
 
         <div className="relative z-10">
@@ -63,11 +58,8 @@ export function LoginPage() {
           className="w-full max-w-[400px]">
 
           {/* Mobile logo */}
-          <Link to="/" className="flex items-center gap-2 mb-8 lg:hidden">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-400 to-blue-500 flex items-center justify-center">
-              <ZapIcon size={15} className="text-white" />
-            </div>
-            <span className="text-sm font-bold dark:text-white text-gray-900">Tapsys Payment Gateway</span>
+          <Link to="/" className="inline-block mb-8 lg:hidden">
+            <img src={TapsysLogo} alt="Tapsys Logo" className="h-8 w-auto" />
           </Link>
 
           <div className="mb-8">

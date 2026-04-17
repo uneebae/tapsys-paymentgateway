@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { FlaskConicalIcon, RocketIcon, ZapIcon, ArrowRightIcon, CheckIcon } from 'lucide-react';
+import { FlaskConicalIcon, RocketIcon, ArrowRightIcon, CheckIcon } from 'lucide-react';
+import TapsysLogo from '../tapsys-logo.png';
 
 type AccountType = 'sandbox' | 'production';
 
@@ -22,11 +23,8 @@ export function AccountTypePage() {
         className="w-full max-w-2xl">
 
         <div className="text-center mb-10">
-          <Link to="/" className="inline-flex items-center gap-2 mb-6">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-400 to-blue-500 flex items-center justify-center">
-              <ZapIcon size={15} className="text-white" />
-            </div>
-            <span className="text-sm font-bold dark:text-white text-gray-900">Tapsys</span>
+          <Link to="/" className="inline-block mb-6">
+            <img src={TapsysLogo} alt="Tapsys Logo" className="h-8 w-auto" />
           </Link>
           <h1 className="text-2xl md:text-3xl font-extrabold dark:text-white text-gray-900">
             How would you like to start?

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { ZapIcon, ShieldCheckIcon, Globe2Icon } from 'lucide-react';
+import { ShieldCheckIcon, Globe2Icon } from 'lucide-react';
+import TapsysLogo from '../tapsys-logo.png';
 
 const footerSections = [
   {
@@ -27,14 +28,8 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-5 gap-10 mb-12">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
-            <Link to="/" className="flex items-center gap-2.5 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-500 flex items-center justify-center shadow-glow">
-                <ZapIcon size={16} className="text-white" />
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="text-sm font-bold text-white tracking-tight">Tapsys</span>
-                <span className="text-[9px] text-emerald-400 font-semibold tracking-widest uppercase">Payment Gateway</span>
-              </div>
+            <Link to="/" className="inline-block mb-4">
+              <img src={TapsysLogo} alt="Tapsys Logo" className="h-12 w-auto" />
             </Link>
             <p className="text-xs text-gray-400 leading-relaxed mb-4">
               Pakistan's leading payment gateway. Fast, secure, and reliable digital payments for every business.

@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRightIcon, MailIcon, PhoneIcon, GlobeIcon, Building2Icon, ZapIcon } from 'lucide-react';
+import { ArrowRightIcon, MailIcon, PhoneIcon, GlobeIcon, Building2Icon } from 'lucide-react';
+import TapsysLogo from '../tapsys-logo.png';
 
 export function SignUpPage() {
   const navigate = useNavigate();
@@ -27,14 +28,8 @@ export function SignUpPage() {
       {/* Left panel */}
       <div className="hidden lg:flex flex-col justify-between w-[45%] bg-gradient-to-br from-sky-400 via-blue-500 to-cyan-500 p-10 relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,rgba(255,255,255,0.12),transparent)] pointer-events-none" />
-        <Link to="/" className="flex items-center gap-2.5 relative z-10">
-          <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
-            <ZapIcon size={18} className="text-white" />
-          </div>
-          <div className="flex flex-col leading-none">
-            <span className="text-sm font-bold text-white tracking-tight">Tapsys</span>
-            <span className="text-[9px] text-white/70 font-semibold tracking-widest uppercase">Payment Gateway</span>
-          </div>
+        <Link to="/" className="inline-block relative z-10">
+          <img src={TapsysLogo} alt="Tapsys Logo" className="h-9 w-auto filter brightness-0 invert" />
         </Link>
 
         <div className="relative z-10">
@@ -68,11 +63,8 @@ export function SignUpPage() {
           className="w-full max-w-[360px]">
 
           {/* Mobile logo */}
-          <Link to="/" className="flex items-center gap-1.5 mb-4 lg:hidden">
-            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-sky-400 to-blue-500 flex items-center justify-center flex-shrink-0">
-              <ZapIcon size={14} className="text-white" />
-            </div>
-            <span className="text-xs font-bold dark:text-white text-gray-900">Tapsys</span>
+          <Link to="/" className="inline-block mb-4 lg:hidden">
+            <img src={TapsysLogo} alt="Tapsys Logo" className="h-7 w-auto" />
           </Link>
 
           <div className="mb-4">

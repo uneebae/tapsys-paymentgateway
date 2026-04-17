@@ -8,8 +8,8 @@ import {
   TagIcon,
   RepeatIcon,
   SettingsIcon,
-  ZapIcon,
 } from 'lucide-react';
+import TapsysLogo from '../tapsys-logo.png';
 
 const navGroups = [
   {
@@ -48,14 +48,8 @@ export function Sidebar() {
     <aside className="fixed left-0 top-0 bottom-0 w-60 dark:bg-navy-800 bg-white dark:border-navy-700 border-gray-200 border-r flex flex-col z-40 shadow-card-lg">
       {/* Logo */}
       <div className="px-5 py-5 dark:border-navy-700 border-gray-200 border-b">
-        <Link to="/dashboard" className="flex items-center gap-2.5 group">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-500 flex items-center justify-center shadow-glow group-hover:scale-110 transition-transform">
-            <ZapIcon size={15} className="text-white" />
-          </div>
-          <div className="flex flex-col leading-none">
-            <span className="text-sm font-bold dark:text-white text-gray-900 tracking-tight">Tapsys</span>
-            <span className="text-[9px] dark:text-emerald-400 text-emerald-600 font-semibold tracking-widest uppercase">Payment Gateway</span>
-          </div>
+        <Link to="/dashboard" className="block">
+          <img src={TapsysLogo} alt="Tapsys Logo" className="h-8 w-auto" />
         </Link>
       </div>
 

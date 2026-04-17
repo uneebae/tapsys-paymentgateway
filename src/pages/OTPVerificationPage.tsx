@@ -1,7 +1,8 @@
 import { useState, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ShieldCheckIcon, ZapIcon } from 'lucide-react';
+import { ShieldCheckIcon } from 'lucide-react';
+import TapsysLogo from '../tapsys-logo.png';
 
 export function OTPVerificationPage() {
   const navigate = useNavigate();
@@ -46,11 +47,8 @@ export function OTPVerificationPage() {
 
         <div className="dark:bg-navy-800 bg-white dark:border-navy-700 border-gray-200 border rounded-2xl p-8 text-center shadow-card-lg">
           {/* Logo */}
-          <Link to="/" className="inline-flex items-center gap-2 mb-6">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-400 to-blue-500 flex items-center justify-center">
-              <ZapIcon size={15} className="text-white" />
-            </div>
-            <span className="text-sm font-bold dark:text-white text-gray-900">Tapsys</span>
+          <Link to="/" className="inline-block mb-6">
+            <img src={TapsysLogo} alt="Tapsys Logo" className="h-8 w-auto" />
           </Link>
 
           <div className="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-sky-400/20 to-blue-500/20 flex items-center justify-center mb-5">
